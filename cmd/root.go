@@ -17,6 +17,7 @@ prki rescues already-large PRs by splitting them into meaningful groups.
 Commands:
   prki analyze    Analyze changes and propose a split plan
   prki split      Execute the split and create child branches/PRs
+  prki check      Check if child PRs meet size and complexity guidelines
   prki status     Show status of parent and child PRs
   prki merge      Merge approved child PRs into the parent branch`,
 }
